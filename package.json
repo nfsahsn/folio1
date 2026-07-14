@@ -1,0 +1,34 @@
+{
+  "name": "folio1",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build && node scripts/check-resume.js",
+    "start": "next start",
+    "lint": "next lint && markdownlint-cli2 '**/*.md'",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^5.4.0",
+    "@tailwindcss/oxide-linux-x64-gnu": "^4.3.0",
+    "@vercel/og": "^0.11.1",
+    "framer-motion": "^12.40.0",
+    "next": "16.2.9",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "react-hook-form": "^7.78.0",
+    "resend": "^6.12.4",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "markdownlint-cli": "^0.31.1",
+    "markdownlint-cli2": "^0.22.1",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
